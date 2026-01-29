@@ -1,32 +1,23 @@
-🪙 Bitcoin Price Monitor (Real-Time)
-Este projeto é um monitor de preços de Bitcoin em tempo real que consome dados da API do Blockchain. O objetivo principal foi praticar requisições assíncronas e manipulação dinâmica do DOM.
+# 🪙 Bitcoin Price Monitor
 
-🚀 Funcionalidades
-Consumo de API: Busca o preço atualizado de compra do Bitcoin em Reais (BRL).
+Este projeto é um monitor de câmbio em tempo real que consome dados da **API pública do Blockchain.info**. Ele exibe o valor de compra do Bitcoin em **Reais (BRL)**, atualizando-se automaticamente para refletir as oscilações do mercado sem a necessidade de recarregar a página.
 
-Atualização Automática: O valor é atualizado na tela a cada 30 segundos sem necessidade de refresh.
+## 🎯 Objetivo do Projeto
+Desenvolvido como parte dos meus estudos sobre **JavaScript Assíncrono**, o foco foi dominar o ciclo de vida de uma requisição API, desde a chamada inicial até a renderização dinâmica no DOM.
 
-Formatação de Moeda: Utilização de métodos nativos do JS para exibição correta do padrão monetário brasileiro (R$).
+## 🚀 Funcionalidades
+* **Consumo Assíncrono:** Utilização de `fetch API` para buscar dados em tempo real.
+* **Atualização Automática:** Implementação de `setInterval` para renovar os dados a cada 30 segundos.
+* **Formatação Monetária:** Uso do método `toLocaleString` para garantir a exibição correta da moeda brasileira (R$).
+* **Feedback Visual:** O sistema indica ao usuário quando uma nova requisição está sendo processada através do console.
 
-Feedback Visual: Implementação de animações CSS para indicar quando uma nova atualização foi recebida.
+## 🧠 Aprendizados Técnicos
+Durante o desenvolvimento, consolidei conceitos fundamentais para um desenvolvedor **Front-end**:
+1. **Manipulação de DOM:** Como selecionar e alterar elementos HTML dinamicamente com base em dados externos.
+2. **Promises e JSON:** Entendimento de como tratar promessas e navegar em objetos JSON complexos.
+3. **Escopo e Tempo:** Gerenciamento de funções temporizadas (`setInterval`) fora do escopo da função de busca para evitar loops infinitos.
 
-🛠️ Tecnologias Utilizadas
-HTML5: Estrutura semântica para o dashboard.
-
-CSS3: Estilização com Dark Mode e animações de @keyframes.
-
-JavaScript (ES6+):
-
-fetch() para consumo de API assíncrona.
-
-setInterval() para controle de tempo.
-
-Manipulação de DOM para atualização de texto e estilos.
-
-🧠 O que eu aprendi neste desafio
-Neste exercício, pude consolidar o conceito de Promises no JavaScript. Aprendi a lidar com o tempo de resposta de servidores externos e a importância de oferecer um feedback visual ao usuário enquanto os dados são carregados ou atualizados. Também pratiquei a navegação em objetos JSON complexos para extrair informações específicas.
-
-🔧 Como rodar o projeto
-Clone este repositório.
-
-Abra o arquivo index.html em seu navegador (recomendo o uso da extensão Live Server no VS Code).
+## 🛠️ Como executar
+1. Clone este repositório.
+2. Abra o arquivo `index.html` em seu navegador.
+3. *Recomendado:* Use a extensão **Live Server** no VS Code para uma melhor experiência.
