@@ -1,0 +1,51 @@
+:root {
+    --gold: #f7931a;
+    --dark: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text: #ffffff;
+}
+
+body {
+    background-color: var(--dark);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card-bitcoin {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    text-align: center;
+    border: 1px solid #444;
+}
+
+.preco {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--gold);
+    margin: 1rem 0;
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Animação para quando o valor mudar */
+.update-flash {
+    animation: flash 0.5s ease-out;
+}
+
+@keyframes flash {
+    0% { opacity: 0.5; transform: scale(1.05); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+.status-dot {
+    height: 8px;
+    width: 8px;
+    background-color: #2ecc71;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+}
