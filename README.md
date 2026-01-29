@@ -21,3 +21,16 @@ Durante o desenvolvimento, consolidei conceitos fundamentais para um desenvolved
 1. Clone este repositório.
 2. Abra o arquivo `index.html` em seu navegador.
 3. *Recomendado:* Use a extensão **Live Server** no VS Code para uma melhor experiência.
+
+4. <center>
+  
+# 📸 Visualização do Projeto
+  
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/23030b8e-3346-41c1-b445-428153af9cd7" />
+
+  
+*Interface do monitor de Bitcoin exibindo o valor em tempo real e log de atualizações.*
+  
+</center>
+
+---
